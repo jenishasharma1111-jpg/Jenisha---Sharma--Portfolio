@@ -631,4 +631,61 @@ p {
         top: -15px;
         left: -15px;
     }
+
+}
+
+/* PORTFOLIO CONTENT UPDATES */
+.hero-subtitle {
+    margin-top: 18px;
+    color: #111;
+    font-size: 1.7rem;
+    font-weight: 600;
+    letter-spacing: 0.04rem;
+}
+
+#projects .project-info .project-link {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 11px 17px;
+    border: 1px solid #ffb347;
+    border-radius: 4px;
+    color: #ffb347;
+    font-size: 1.35rem;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+#projects .project-info .project-link:hover,
+#projects .project-info .project-link:focus-visible {
+    background: #ffb347;
+    color: #16181d;
+}
+
+.contact-card p a {
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+.contact-card p a:hover,
+.contact-card p a:focus-visible {
+    color: rgb(255, 77, 0);
+    text-decoration: underline;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.1rem;
+    font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    .hero-subtitle {
+        font-size: 1.45rem;
+    }
+
+    #projects .project-info {
+        padding: 30px 25px;
+    }
 }
